@@ -96,10 +96,10 @@ It returns itself for useful to method chain.
 
 It connect to target for sending data and raising an error.  Connected target should have `onData` method because this method is used by sending data and raising an error.
 
-###Arguments
+####Arguments
 
   - `target` is a target to connect.  It is a `Object` and should have `onData` method.
 
-###Returns
+####Returns
 
 It returns `target` for useful to connect chain, looks like `pomp.connect(hoos).connect(tuin)`.
