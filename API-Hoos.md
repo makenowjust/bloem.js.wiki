@@ -12,7 +12,7 @@ It returns new instance of `Hoos`.  If you miss `new`, it returns new instance t
 
 ####Arguments
 
-  - `handler` is a `Function`, signature is `function handler(error, data, next)`.  This signature imitate Node.js's API.
+  - `handler` is a `Function`, signature is `function handler(error, data, next)`.  This signature imitates Node.js's API.
 
 
 ##Methods
